@@ -1,0 +1,10 @@
+[project]
+name = "jsondiff-cli"
+version = "0.1.0"
+description = "Structural diff for JSON documents"
+authors = [{ name = "jkammons" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+jsondiff = "jsondiff.cli:main"
